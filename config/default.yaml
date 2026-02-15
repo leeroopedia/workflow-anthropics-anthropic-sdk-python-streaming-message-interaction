@@ -1,0 +1,22 @@
+# Default configuration for streaming message interaction
+#
+# Override any parameter via CLI flags or environment variables.
+
+# Anthropic API settings
+api:
+  # Model to use for generation (can also set ANTHROPIC_MODEL env var)
+  model: "claude-sonnet-4-20250514"
+  # Maximum tokens to generate per response
+  max_tokens: 1024
+
+# Streaming settings
+streaming:
+  # Display mode: "text" for text-only, "events" for full event details
+  display_mode: "text"
+  # Whether to print the final accumulated message summary
+  show_final_message: true
+  # Whether to show token usage statistics
+  show_usage: true
+
+# System prompt (optional, leave empty to skip)
+system_prompt: ""
